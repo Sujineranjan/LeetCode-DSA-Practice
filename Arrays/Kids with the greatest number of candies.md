@@ -16,10 +16,8 @@ Explanation: If you give all extraCandies to:
 1. Finding the maximum value of the candies
 2. Creating an ArrayList of boolean data type 
 3. Check the condition and return the result 
-#### Time Complexity: 
-            O(n)
-#### Space Complexity:
-            O(1)
+#### Time Complexity: O(n)
+#### Space Complexity: O(1)
 ## Java Solution:
 ```java
 class Solution {
@@ -43,6 +41,7 @@ class Solution {
 }
 ```
 ## Dry Run :
+```
 candies=[2,3,5,1,3] , extracandies=3
 max=0; 1st for loop
 i=0: n=2 => 0<2(max<n) => max=2
@@ -56,6 +55,7 @@ i=1: n=3 => (3+3)>=5 => true
 i=2: n=5 => (5+3)>=5 => true
 i=3: n=1 => (1+3)>=5 => false
 i=4: n=3 => (3+3)>=5 => true
+```
 ## Output:
 result= [true,true,true,false,true]
 
