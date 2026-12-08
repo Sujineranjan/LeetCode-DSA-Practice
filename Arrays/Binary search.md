@@ -43,6 +43,7 @@ class Solution {
 }
 ```
 ## Dry Output:
+```
 Index => 0 1 2 3 4 5
 nums => -1 0 3 5 9 12
 Target =9 
@@ -56,6 +57,7 @@ left=2+1=3
 mid=3+(5-3)/2=3+1=4
 if (nums[mid])9==9 =>YES 
 return mid=4
+```
 ## Output:
 4
  
