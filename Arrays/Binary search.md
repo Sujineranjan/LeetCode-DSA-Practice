@@ -45,7 +45,7 @@ class Solution {
 ## Dry Output:
 ```
 Index => 0 1 2 3 4 5
-nums => -1 0 3 5 9 12
+nums=> [-1 0 3 5 9 12]
 Target =9 
 left=0, right =5
 mid=0+(5-0)/2=0+2=2
